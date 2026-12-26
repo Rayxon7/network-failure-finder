@@ -1,0 +1,12 @@
+# Each line: device -> device it depends on to reach the internet
+internet
+router_main -> internet
+switch_a -> router_main
+switch_b -> router_main
+server_db -> switch_a
+server_web -> switch_a
+laptop_1 -> switch_b
+laptop_2 -> switch_b
+printer -> switch_b
+backup_router -> internet
+camera -> backup_router
